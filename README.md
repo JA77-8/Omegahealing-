@@ -1,0 +1,2 @@
+# Omegahealing-
+Ondas cerebrales 
